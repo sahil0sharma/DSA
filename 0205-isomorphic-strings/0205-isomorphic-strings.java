@@ -1,23 +1,33 @@
+
 class Solution {
     public boolean isIsomorphic(String s, String t) {
+
         if (s.length() != t.length()) {
             return false;
         }
 
-        int[] mapS = new int[256];
-        int[] mapT = new int[256];
-        Arrays.fill(mapS, -1);
-        Arrays.fill(mapT, -1);
+        Map<Character, Character> map1 = new HashMap<>();
+        Map<Character, Character> map2 = new HashMap<>();
 
         for (int i = 0; i < s.length(); i++) {
-            char c1 = s.charAt(i);
-            char c2 = t.charAt(i);
 
-            if (mapS[c1] == -1 && mapT[c2] == -1) {
-                mapS[c1] = c2;
-                mapT[c2] = c1;
-            } else if (mapS[c1] != c2 || mapT[c2] != c1) {
-                return false;
+            char a = s.charAt(i);
+            char b = t.charAt(i);
+
+            if (map1.containsKey(a)) {
+                if (map1.get(a) != b) {
+                    return false;
+                }
+            } else {
+                map1.put(a, b);
+            }
+
+            if (map2.containsKey(b)) {
+                if (map2.get(b) != a) {
+                    return false;
+                }
+            } else {
+                map2.put(b, a);
             }
         }
 
