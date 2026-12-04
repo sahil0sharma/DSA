@@ -54,6 +54,7 @@ DSA solving
 | [0485-max-consecutive-ones](https://github.com/sahil0sharma/DSA/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/sahil0sharma/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sahil0sharma/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/sahil0sharma/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/sahil0sharma/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/sahil0sharma/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sahil0sharma/DSA/tree/master/0724-find-pivot-index) |
@@ -134,6 +135,7 @@ DSA solving
 | [0525-contiguous-array](https://github.com/sahil0sharma/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sahil0sharma/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/sahil0sharma/DSA/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/sahil0sharma/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0904-fruit-into-baskets](https://github.com/sahil0sharma/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sahil0sharma/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sahil0sharma/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -272,6 +274,7 @@ DSA solving
 | [0451-sort-characters-by-frequency](https://github.com/sahil0sharma/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/sahil0sharma/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0567-permutation-in-string](https://github.com/sahil0sharma/DSA/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/sahil0sharma/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0680-valid-palindrome-ii](https://github.com/sahil0sharma/DSA/tree/master/0680-valid-palindrome-ii) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sahil0sharma/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/sahil0sharma/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
