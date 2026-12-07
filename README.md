@@ -32,6 +32,7 @@ DSA solving
 | [0035-search-insert-position](https://github.com/sahil0sharma/DSA/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/sahil0sharma/DSA/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/sahil0sharma/DSA/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/sahil0sharma/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sahil0sharma/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/sahil0sharma/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sahil0sharma/DSA/tree/master/0075-sort-colors) |
@@ -116,6 +117,7 @@ DSA solving
 | [0001-two-sum](https://github.com/sahil0sharma/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sahil0sharma/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/sahil0sharma/DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/sahil0sharma/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/sahil0sharma/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/sahil0sharma/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/sahil0sharma/DSA/tree/master/0141-linked-list-cycle) |
@@ -209,6 +211,7 @@ DSA solving
 | [0015-3sum](https://github.com/sahil0sharma/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sahil0sharma/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/sahil0sharma/DSA/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/sahil0sharma/DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/sahil0sharma/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sahil0sharma/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sahil0sharma/DSA/tree/master/0169-majority-element) |
@@ -261,6 +264,7 @@ DSA solving
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sahil0sharma/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/sahil0sharma/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/sahil0sharma/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/sahil0sharma/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0151-reverse-words-in-a-string) |
