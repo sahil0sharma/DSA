@@ -273,6 +273,7 @@ DSA solving
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sahil0sharma/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/sahil0sharma/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/sahil0sharma/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/sahil0sharma/DSA/tree/master/0076-minimum-window-substring) |
@@ -453,6 +454,11 @@ DSA solving
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sahil0sharma/DSA/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sahil0sharma/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sahil0sharma/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
