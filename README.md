@@ -183,6 +183,7 @@ DSA solving
 | [0443-string-compression](https://github.com/sahil0sharma/DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/sahil0sharma/DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/sahil0sharma/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/sahil0sharma/DSA/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sahil0sharma/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -295,6 +296,7 @@ DSA solving
 | [0567-permutation-in-string](https://github.com/sahil0sharma/DSA/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/sahil0sharma/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0680-valid-palindrome-ii](https://github.com/sahil0sharma/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sahil0sharma/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/sahil0sharma/DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 ## Divide and Conquer
@@ -328,6 +330,7 @@ DSA solving
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sahil0sharma/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Sweep Line
 |  |
@@ -460,6 +463,7 @@ DSA solving
 | [0143-reorder-list](https://github.com/sahil0sharma/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
 | ------- |
