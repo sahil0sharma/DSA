@@ -1,29 +1,28 @@
 class Solution {
     public boolean isValid(String s) {
-        // Quick optimization: odd-length strings can never be balanced
-        if (s.length() % 2 != 0) {
-            return false;
-        }
+        
+        Stack<Character> st = new Stack<>();
 
-        Deque<Character> stack = new ArrayDeque<>();
+        for(int i = 0; i < s.length(); i++){
 
-        for (char c : s.toCharArray()) {
-            // Push the expected closing bracket for each opening bracket
-            if (c == '(') {
-                stack.push(')');
-            } else if (c == '{') {
-                stack.push('}');
-            } else if (c == '[') {
-                stack.push(']');
-            } else {
-                // If stack is empty or top doesn't match, it's invalid
-                if (stack.isEmpty() || stack.pop() != c) {
+            char ch = s.charAt(i);
+
+            if(ch == '(' || ch == '{' || ch == '['){
+                st.push(ch);
+            }else {
+                if(st.isEmpty()){
                     return false;
                 }
+
+                char top = st.pop();
+
+                if(ch == ')' && top != '(' || ch == ']' && top != '[' || ch == '}' && top != '{'){
+                    return false;
+                }
+
             }
         }
 
-        // Valid only if no unmatched opening brackets remain
-        return stack.isEmpty();
+        return st.isEmpty();
     }
 }
