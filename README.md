@@ -59,6 +59,7 @@ DSA solving
 | [0560-subarray-sum-equals-k](https://github.com/sahil0sharma/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/sahil0sharma/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/sahil0sharma/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/sahil0sharma/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sahil0sharma/DSA/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/sahil0sharma/DSA/tree/master/0875-koko-eating-bananas) |
@@ -326,6 +327,7 @@ DSA solving
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sahil0sharma/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Sweep Line
 |  |
@@ -457,6 +459,7 @@ DSA solving
 | [0020-valid-parentheses](https://github.com/sahil0sharma/DSA/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sahil0sharma/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
