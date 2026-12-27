@@ -11,6 +11,7 @@ DSA solving
 | [0069-sqrtx](https://github.com/sahil0sharma/DSA/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sahil0sharma/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/sahil0sharma/DSA/tree/master/0202-happy-number) |
+| [0227-basic-calculator-ii](https://github.com/sahil0sharma/DSA/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/sahil0sharma/DSA/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sahil0sharma/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sahil0sharma/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -285,6 +286,7 @@ DSA solving
 | [0151-reverse-words-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/sahil0sharma/DSA/tree/master/0205-isomorphic-strings) |
 | [0214-shortest-palindrome](https://github.com/sahil0sharma/DSA/tree/master/0214-shortest-palindrome) |
+| [0227-basic-calculator-ii](https://github.com/sahil0sharma/DSA/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/sahil0sharma/DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/sahil0sharma/DSA/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/sahil0sharma/DSA/tree/master/0383-ransom-note) |
@@ -466,6 +468,7 @@ DSA solving
 | [0020-valid-parentheses](https://github.com/sahil0sharma/DSA/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sahil0sharma/DSA/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sahil0sharma/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/sahil0sharma/DSA/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
