@@ -292,6 +292,7 @@ DSA solving
 | [0383-ransom-note](https://github.com/sahil0sharma/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/sahil0sharma/DSA/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/sahil0sharma/DSA/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sahil0sharma/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sahil0sharma/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/sahil0sharma/DSA/tree/master/0443-string-compression) |
@@ -462,6 +463,7 @@ DSA solving
 | [0203-remove-linked-list-elements](https://github.com/sahil0sharma/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/sahil0sharma/DSA/tree/master/0394-decode-string) |
 ## Stack
 |  |
 | ------- |
@@ -470,6 +472,7 @@ DSA solving
 | [0150-evaluate-reverse-polish-notation](https://github.com/sahil0sharma/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/sahil0sharma/DSA/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/sahil0sharma/DSA/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/sahil0sharma/DSA/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/sahil0sharma/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/sahil0sharma/DSA/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/sahil0sharma/DSA/tree/master/2390-removing-stars-from-a-string) |
